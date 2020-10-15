@@ -1,3 +1,3 @@
-Welcome to the ECE411_Team6_Practicum wiki!
+Welcome to the ECE411 Team 6 Practicum Wiki page 
 
 [[Project Ideas]]
