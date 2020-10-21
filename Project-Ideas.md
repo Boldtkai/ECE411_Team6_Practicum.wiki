@@ -1,5 +1,7 @@
 # Potential ECE411 Practicum Project Ideas 
 
+Chosen Project: COVID-19 Social Distancing Belt
+
 **1) Smart Greenhouse** 
 
 Project Function: An integrated system that will monitor the present condition of plants. These conditions include the moisture level of the soil and humidity of the surrounding area. If the soil reaches an inadequate state, then it’ll pump the appropriate amount of water to the plant to maintain maximum plant life.
@@ -35,7 +37,7 @@ Actuator:
 
 ***
 
-**3) Covid-19 Social Distancing Device**
+**3) Covid-19 Social Distancing Belt/Device**
 
 A monitoring device attached to the user’s clothing. This system will detect when a 6’ perimeter around the user. If the 6’ perimeter has been breached then it will notify the user through a specific LED sequence and an audio recording.
 
