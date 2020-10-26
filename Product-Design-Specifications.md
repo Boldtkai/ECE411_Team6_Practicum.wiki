@@ -41,7 +41,29 @@ However, we want to build a simple solution to the current pandemic by construct
 ***
 ## 4 - System Architecture
 
-Level 1 Block Diagram for Social Distancing Device
+Level 1 Block Diagram for Social Distancing Device (Version 1.01)
+
+![](https://github.com/Boldtkai/ECE411_Team6_Practicum/blob/main/ECE411%20-%20Level%201%20Block%20Diagram%20Version%201.01.PNG)
+
+Note: The contactless temperature sensor (MLX90614) wasn’t added to the block diagram, because of the uncertainty with feasibility in our design. This diagram will be revised through sensor testing.
+
+***
+## 5 - Design Specification
+
+**Functionality:** The Social Distancing Device will measure the distance of another person entering an enclosed distance of 6’ to the user. This condition will be determined by several sensors. We’re projecting to utilize either an ultrasonic or Time of Flight (ToF) sensor to accurately measure and check the distance from the user to the object, while having a contactless temperature sensor to measure the ambient temperature to determine whether this object is either a person or an inanimate object. If both conditions are met then the device will either have a flashing LED pattern to alert the user if the person is less than 6’ away from the user. If the distance reaches less than 2’ the social distancing device will send an auditory alert stating that the user is in dangerous contact with another person. This device will constantly monitor and verify these conditions, while the user runs errands or conduct business throughout their day.
+
+Processor: Atmega328-pu
+
+Sensors: Time of Flight (ToF) or Ultrasonic sensors to monitor the distance between the user and another object. Contactless Temperature Sensor (MLX90614) to measure the ambient temperature from another person to distinguish a person within the 6’ radius rather than an inanimate object. Currently the contactless temperature sensor wasn’t provided into the Block 1 diagram, because feasibility testing is still occurring before finalizing it into the design.
+
+Actuators: LED Sequence and LM386 Audio Amplifier.
+
+Power Supply: A battery (preferably 9V).
+
+* The design will have a belt as the foundation with sensors strategically placed around the belt. The belt will have enclosures where the processor and sensors reside. This enclosure may be detachable
+* The firmware will be the Arduino bootloader.
+* The IDE used will be the Arduino IDE aka “processing”
+
 
 
 
