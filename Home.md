@@ -6,4 +6,4 @@ Welcome to the ECE411 Team 6 Practicum Wiki page
 
 [[Product Design Specification]]
 
-[[Detailed Design]]
+
