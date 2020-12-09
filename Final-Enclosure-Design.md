@@ -1,4 +1,4 @@
-For our enclosure, we decided to use Fusion 360 because of its compatibility with Eagle CAD.
+To model our enclosure, we decided to use Fusion 360 because of its compatibility with Eagle CAD.
 # Enitre Enclosure
  ***
 
