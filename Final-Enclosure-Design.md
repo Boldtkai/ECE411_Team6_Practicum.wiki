@@ -8,4 +8,5 @@ Not shown in the picture above is the handle on the top side of the box. The ent
 # Just the Lid 
 ![](https://github.com/Boldtkai/ECE411_Team6_Practicum/blob/main/Enclosure%20Files/Just%20lid.png)
 
-[Link to Lid stl file](https://github.com/Boldtkai/ECE411_Team6_Practicum/blob/main/Enclosure%20Files/lid.stl)
+Not shown in the picture above are the LED tubes on the underside of the lid. The entire 3d model can be viewed 
+[here.](https://github.com/Boldtkai/ECE411_Team6_Practicum/blob/main/Enclosure%20Files/lid.stl)
