@@ -3,4 +3,9 @@ For our enclosure, we decided to use Fusion 360 because of its compatibility wit
 ![](https://github.com/Boldtkai/ECE411_Team6_Practicum/blob/main/Enclosure%20Files/Full%20Enclosure.png)
 # Just the Box
 ![](https://github.com/Boldtkai/ECE411_Team6_Practicum/blob/main/Enclosure%20Files/Just%20box.png)
-[Link to Box stl file](https://github.com/Boldtkai/ECE411_Team6_Practicum/blob/main/Enclosure%20Files/Enclosure.stl)
+
+Not shown in the picture above is the handle on the top side of the box. The entire 3d model can be viewed [here.](https://github.com/Boldtkai/ECE411_Team6_Practicum/blob/main/Enclosure%20Files/Enclosure.stl)
+# Just the Lid 
+![](https://github.com/Boldtkai/ECE411_Team6_Practicum/blob/main/Enclosure%20Files/Just%20lid.png)
+
+[Link to Lid stl file](https://github.com/Boldtkai/ECE411_Team6_Practicum/blob/main/Enclosure%20Files/lid.stl)
