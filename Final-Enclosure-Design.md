@@ -16,3 +16,8 @@ Not shown in the picture above is the handle on the top side of the box. The ent
 
 Not shown in the picture above are the LED tubes on the underside of the lid. The entire 3d model can be viewed 
 [here.](https://github.com/Boldtkai/ECE411_Team6_Practicum/blob/main/Enclosure%20Files/lid.stl)
+
+# 3D Print of Enclosure
+***
+![lid_box](https://github.com/Boldtkai/ECE411_Team6_Practicum/blob/main/Enclosure%20Files/Full_Enclosure.jpg)
+![lid_box](https://github.com/Boldtkai/ECE411_Team6_Practicum/blob/main/Enclosure%20Files/Lid_and_Box.jpg)
